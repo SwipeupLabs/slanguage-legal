@@ -1,40 +1,106 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Slanguage - Privacy Policy</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-        h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        h2 { margin-top: 30px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slanguage - Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    max-width: 880px;
+    margin: 40px auto;
+    padding: 0 22px 60px;
+  }
+  nav { margin-bottom: 28px; font-size: 0.95rem; }
+  nav a { margin-right: 14px; }
+  h1 { border-bottom: 2px solid #e5e5e5; padding-bottom: 12px; }
+  h2 { margin-top: 32px; }
+  li { margin: 8px 0; }
+  .meta { opacity: 0.75; }
+  .note { padding: 12px 14px; border: 1px solid #d8d8d8; border-radius: 10px; }
+  footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 0.95rem; }
+</style>
 </head>
 <body>
-    <h1>Slanguage Privacy Policy</h1>
-<p>Welcome to Slanguage (hereinafter referred to as "the App" or "this App"), a mobile application developed by the Slanguage Team (hereinafter referred to as "we," "us," or "our"). We highly value your privacy. This Privacy Policy is designed to explain how we collect, use, transfer, and protect your personal data. By downloading, installing, or using this App, you signify your agreement to the practices described in this Privacy Policy.</p>
+<nav>
+  <strong>Privacy Policy:</strong>
+  <a href="privacy-en.html" lang="en">English</a>
+  <a href="privacy-zh.html" lang="zh-TW">繁體中文</a>
+  <a href="privacy-cn.html" lang="zh-CN">简体中文</a>
+</nav>
 
-<p>1. Data Collection and Usage<br>
--Text Data: When you use the translation, contextual slang, or tone-switching features of this App, the text you enter is transmitted via a secure, encrypted connection (HTTPS) to third-party AI service providers (such as the Google Gemini API) for real-time text analysis and translation processing. We do not permanently store, retain, or utilize any of your input text on our cloud servers.<br>
--Financial and Payment Data: The subscription and payment features of this App are fully processed through the In-App Purchase (IAP) mechanisms of the Google Play Store / Apple App Store and managed via the third-party framework RevenueCat. We do not collect, store, read, or have access to your credit card numbers, bank accounts, or any real financial data.<br>
--Technical and Error Data: To optimize the user experience, we automatically collect anonymous performance data (such as crash logs, network connection errors, and HTTP status codes). This data does not contain any personally identifiable information (PII).</p>
+<h1>Slanguage Privacy Policy</h1>
+<p class="meta"><strong>Effective Date:</strong> August 12, 2026<br>
+<strong>Last Updated:</strong> August 12, 2026</p>
 
-<p>2. Third-Party Service Providers<br>
-To maintain stable operations, optimize cross-border connectivity, and manage subscription monetization, we utilize the following trusted third-party SDKs:<br>
--Google Firebase / Crashlytics: Used for analyzing app crash causes, performance monitoring, and anonymous active user statistics.<br>
--Sentry: Used for real-time monitoring of network connectivity errors and API exceptions.<br>
--RevenueCat: Used to securely validate, manage, and synchronize your VIP subscription status.<br>
-💡 The processing of data by the aforementioned service providers is governed by their respective privacy policies. We only share de-identified data with these providers to the extent strictly necessary to achieve the functionalities stated above.</p>
+<p>Slanguage is developed and operated by SwipeUp Labs (“we,” “us,” or “our”). This Privacy Policy explains what information is processed when you use the Slanguage mobile application (“Slanguage” or the “App”), why it is processed, which service providers are involved, and the choices available to you.</p>
 
-<p>3. Data Security and Transmission<br>
-We implement industry-standard Transport Layer Security (HTTPS/TLS) to encrypt all data during transmission. This ensures the security of your data in transit and protects it from unauthorized access, modification, or disclosure.</p>
+<h2>1. Information We Process</h2>
 
-<p>4. User Rights and Data Deletion<br>
-Since this App operates on a registration-free (anonymous and localized) model, we do not create individual user accounts on our cloud servers.<br>
-The translation text you input is released from memory immediately after the API response is generated.<br>
-If you wish to cancel your subscription or manage payment records, you can do so at any time through your Apple ID or Google Account settings. You can also clear local data via the settings within this App to remove local caches.</p>
+<h3>1.1 Translation Text and AI Processing</h3>
+<p>When you use Slanguage’s translation, contextual-language, slang, or tone features, the text you enter is transmitted over an encrypted connection to the Google Gemini API for AI processing. Slanguage does not intentionally store your translation input or generated translation result in its own persistent cloud database as part of the normal translation workflow.</p>
+<p>Some requests may use Google Search grounding to improve context or current-information handling. Google states that, when Grounding with Google Search is used, prompts, contextual information, and generated output are stored by Google for 30 days for purposes related to grounded results, search suggestions, debugging, and testing. Google’s handling of such data is governed by Google’s applicable terms and privacy documentation.</p>
 
-<p>5. Policy Changes and Contact Information<br>
-We may update this Privacy Policy from time to time to reflect changes in our services or legal requirements. The amended policy will become effective immediately upon publication. If you have any questions regarding this Privacy Policy or our data practices, please feel free to contact us via the official support email listed on our App Store / Google Play page.</p>
+<h3>1.2 Anonymous Identifiers</h3>
+<p>Slanguage does not require you to register with your name, email address, or password. However, the App and its service providers may generate and process anonymous or pseudonymous identifiers needed to operate the service, such as a Firebase Anonymous Authentication UID, Firebase installation or Crashlytics installation identifiers, and a RevenueCat App User ID.</p>
+
+<h3>1.3 Usage, Trial, and Anti-Abuse Data</h3>
+<p>To provide free usage limits, trial access, prevent abuse, and keep service state synchronized, Slanguage may process information such as translation usage counts, daily quota state, trial status, paywall state, and related technical service-state data. This information may be associated with an anonymous App identifier.</p>
+
+<h3>1.4 Subscription and Purchase Information</h3>
+<p>Subscriptions are purchased through Apple App Store or Google Play and are managed with RevenueCat. We may process subscription-related information such as product identifiers, entitlement status, subscription status, transaction or receipt-related information made available by the platform or RevenueCat, and purchase history necessary to validate and restore Premium access.</p>
+<p>We do not receive or store your full payment card number, bank account number, or other payment credentials entered into Apple App Store or Google Play.</p>
+
+<h3>1.5 Diagnostics and Technical Performance Data</h3>
+<p>In release versions of the App, Firebase Crashlytics may receive crash reports and selected non-fatal diagnostic events. These may include stack traces, error categories, network or API error information, HTTP status codes, App version/build information, operating system and device metadata, installation identifiers, locale or feature metadata, and selected timing measurements used to diagnose unusually slow translation requests.</p>
+<p>Our diagnostic implementation is designed not to intentionally include your translation input, translation result, email address, Firebase user UID, RevenueCat customer identifier, subscription receipt, or purchase token in Crashlytics diagnostic context.</p>
+
+<h2>2. Third-Party Service Providers</h2>
+<ul>
+  <li><strong>Google Gemini API / Google Search grounding:</strong> AI text processing and, when applicable, grounding with current web information.</li>
+  <li><strong>Google Firebase:</strong> anonymous authentication, Cloud Firestore synchronization, Remote Config, Firebase Installations, and related App functionality.</li>
+  <li><strong>Firebase Crashlytics:</strong> crash reporting, non-fatal diagnostics, and selected technical performance diagnostics.</li>
+  <li><strong>RevenueCat:</strong> subscription validation, purchase history, entitlement management, subscription status synchronization, and purchase restoration.</li>
+  <li><strong>Apple App Store / Google Play:</strong> payment processing, billing, subscription management, and platform purchase records.</li>
+</ul>
+<p>Each third-party provider processes data under its own terms and privacy practices. We provide or permit access only to information reasonably necessary to operate the relevant feature.</p>
+
+<h2>3. How We Use Information</h2>
+<ul>
+  <li>To provide translations and AI-powered language features.</li>
+  <li>To authenticate anonymous App sessions and synchronize service state.</li>
+  <li>To enforce free usage limits, trials, security measures, and anti-abuse controls.</li>
+  <li>To validate, restore, and manage Premium subscriptions.</li>
+  <li>To diagnose crashes, errors, connectivity problems, and unusually slow requests.</li>
+  <li>To maintain service reliability, security, and compatibility.</li>
+</ul>
+
+<h2>4. Advertising and Tracking</h2>
+<p>Based on the current version of Slanguage, we do not use the information described above for third-party advertising, and we do not use it to track you across apps or websites owned by other companies for targeted advertising or advertising measurement.</p>
+
+<h2>5. Data Security</h2>
+<p>We use industry-standard HTTPS/TLS encryption for data transmitted between the App and supported online services. No method of electronic transmission or storage is completely secure, so absolute security cannot be guaranteed.</p>
+
+<h2>6. Data Retention and Deletion</h2>
+<p>Slanguage does not intentionally persist translation input or generated translation results in its own cloud database during the normal translation workflow. Anonymous identifiers, usage/quota state, subscription information, and diagnostic records may be retained for as long as reasonably necessary to provide the service, prevent abuse, validate purchases, diagnose technical problems, comply with legal obligations, and meet the applicable retention practices of our service providers.</p>
+<p>As noted above, Google states that data associated with Grounding with Google Search is stored for 30 days. Other third-party retention periods are governed by the applicable provider’s policies.</p>
+<p>You may clear locally stored App data using available App or device controls. You may manage or cancel subscriptions through your Apple or Google account settings. To request deletion of data that Slanguage controls and that can reasonably be identified from your request, contact us at <a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a>. Because Slanguage primarily uses anonymous identifiers, we may need information reasonably necessary to locate the relevant anonymous record, and in some cases a record may not be technically linkable to you.</p>
+
+<h2>7. Your Choices</h2>
+<p>You can choose not to submit text for AI processing by not using the translation features. Where the App presents a privacy or AI-processing disclosure, you may choose not to proceed. You may also stop using the App, clear local App data, and manage your subscription through the applicable platform.</p>
+
+<h2>8. Changes to This Policy</h2>
+<p>We may update this Privacy Policy to reflect changes in the App, service providers, legal requirements, or data practices. We will update the “Last Updated” date when we make changes. Material changes may also be communicated in the App where appropriate.</p>
+
+<h2>9. Contact Us</h2>
+<p>For privacy questions or deletion requests, contact:</p>
+<p><strong>SwipeUp Labs / Slanguage Support</strong><br>
+<a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a></p>
+
+<footer>
+<a href="terms-en.html">Terms of Service</a>
+</footer>
 </body>
 </html>

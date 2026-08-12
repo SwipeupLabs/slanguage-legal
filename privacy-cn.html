@@ -1,40 +1,106 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Slanguage - 隐私权政策</title>
-    <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-        h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
-        h2 { margin-top: 30px; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slanguage - 隐私政策</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+    max-width: 880px;
+    margin: 40px auto;
+    padding: 0 22px 60px;
+  }
+  nav { margin-bottom: 28px; font-size: 0.95rem; }
+  nav a { margin-right: 14px; }
+  h1 { border-bottom: 2px solid #e5e5e5; padding-bottom: 12px; }
+  h2 { margin-top: 32px; }
+  li { margin: 8px 0; }
+  .meta { opacity: 0.75; }
+  .note { padding: 12px 14px; border: 1px solid #d8d8d8; border-radius: 10px; }
+  footer { margin-top: 44px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 0.95rem; }
+</style>
 </head>
 <body>
-    <h1>Slanguage 隐私权政策</h1>
-<p>欢迎您使用由 Slanguage 团队（以下简称「我们」）开发的行动应用程式 Slanguage（以下简称「本应用程式」或「本App」）。我们极为重视您的隐私权，本政策旨在说明我们如何收集、使用、传输及保护您的个人资料。当您下载、安装或使用本App时，即表示您同意本隐私权政策所述之内容。 </p>
+<nav>
+  <strong>隐私政策：</strong>
+  <a href="privacy-en.html" lang="en">English</a>
+  <a href="privacy-zh.html" lang="zh-TW">繁體中文</a>
+  <a href="privacy-cn.html" lang="zh-CN">简体中文</a>
+</nav>
 
-<p>1. 【资料收集与使用】<br>
--文本资料： 当您使用本App的翻译、语境或口条切换功能时，您输入的文本将透过安全加密连线（HTTPS）传送至第三方 AI 服务商（如 Google Gemini API）进行即时文本分析与翻译处理。我们不会在云端伺服器永久储存、保留或利用您的任何输入文本。 <br>
--金流资料： 本App的订阅与付费功能完全由 Google Play Store / Apple App Store 的应用内购买（In-App Purchase）机制及第三方套件 RevenueCat 处理。我们不会收集、储存、读取或接触您的信用卡号码、银行帐户或任何真实财务资料。 <br>
--技术与错误资料： 为了优化 App 使用体验，我们会自动收集匿名的效能数据（如崩溃记录、网路连线错误、HTTP 状态码）。这些资料不包含任何可识别您个人身份的资讯。 </p>
+<h1>Slanguage 隐私政策</h1>
+<p class="meta"><strong>生效日期：</strong>2026 年 8 月 12 日<br>
+<strong>最后更新：</strong>2026 年 8 月 12 日</p>
 
-<p>2. 【第三方服务供应商】<br>
-为了维持 App 的稳定运作、连线优化与订阅变现，我们使用了以下受信赖的第三方 SDK：<br>
--Google Firebase / Crashlytics： 用于分析 App 崩溃原因、效能监控与匿名活跃用户统计。 <br>
--Sentry： 用于即时监控跨国网路连线错误与 API 异常状态。 <br>
--RevenueCat： 用于安全地验证、管理及同步您的 VIP 订阅状态​​。 <br>
-💡 上述服务商对资料的处理均受其各自隐私权政策的约束。我们仅会在实现上述功能所必需的范围内，与这些供应商共享去识别化的数据。 </p>
+<p>Slanguage 由 SwipeUp Labs 开发与运营（以下简称“我们”）。本隐私政策说明您使用 Slanguage 移动应用程序（以下简称“Slanguage”或“本 App”）时，我们会处理哪些信息、处理目的、涉及哪些第三方服务，以及您可以采取的隐私选择。</p>
 
-<p>3. 【资料安全与传输】<br>
-我们采用业界标准的传输层安全协议（HTTPS/TLS）对所有数据进行加密，确保您的数据在传输过程中的安全性，防止未经授权的存取、修改或泄漏。 </p>
+<h2>1. 我们处理的信息</h2>
 
-<p>4. 【使用者权利与资料删除】<br>
-由于本App采取免注册（或匿名/本地化）的运作模式，我们并未在云端伺服器建立您的个人帐户。 <br>
-您输入的翻译文本在完成 API 回传后即从记忆体释放。 <br>
-若您欲取消订阅或清除付费纪录，您可随时透过您的 Apple ID 或 Google 帐户设定进行订阅管理，或透过本App内的设定清除本地快取。 </p>
+<h3>1.1 翻译文本与 AI 处理</h3>
+<p>当您使用 Slanguage 的翻译、语境、俚语或语气功能时，您输入的文本会通过加密连接传送至 Google Gemini API 进行 AI 处理。在一般翻译流程中，Slanguage 不会刻意将您的翻译原文或生成的翻译结果持久存储在我们自己的云端数据库中。</p>
+<p>部分请求可能使用 Google Search grounding，以改善语境或即时信息处理。Google 表示，使用 Grounding with Google Search 时，提示内容、上下文信息与生成输出会由 Google 保存 30 天，用于与 grounding 结果、搜索建议、调试与测试相关的目的。Google 对该等数据的处理受其适用条款与隐私文件约束。</p>
 
-<p>5. 【政策变更与联络方式】<br>
-我们可能会不时更新本隐私权政策以反映服务的变更或法律法规的要求。修改后的政策将于发布时立即生效。若您对本隐私权政策或资料处理有任何疑问，欢迎透过 App 商店页面提供之官方联络信箱与我们联系。 <p>
+<h3>1.2 匿名标识符</h3>
+<p>Slanguage 不要求您使用姓名、电子邮件或密码注册。不过，本 App 与服务提供商可能会生成及处理提供服务所需的匿名或假名标识符，例如 Firebase 匿名验证 UID、Firebase installation / Crashlytics installation 标识符，以及 RevenueCat App User ID。</p>
+
+<h3>1.3 使用量、试用与防滥用数据</h3>
+<p>为了提供免费使用额度、试用功能、防止滥用并同步服务状态，Slanguage 可能会处理翻译使用次数、每日额度状态、试用状态、付费墙状态，以及相关技术服务状态数据。这些信息可能与匿名 App 标识符相关联。</p>
+
+<h3>1.4 订阅与购买信息</h3>
+<p>订阅交易通过 Apple App Store 或 Google Play 完成，并使用 RevenueCat 管理。我们可能会处理商品标识符、Premium 权益状态、订阅状态、平台或 RevenueCat 提供的交易／收据相关信息，以及验证或恢复 Premium 权限所需的购买记录。</p>
+<p>我们不会取得或存储您在 Apple App Store 或 Google Play 输入的完整信用卡号、银行账户号码或其他付款凭证。</p>
+
+<h3>1.5 诊断与技术性能数据</h3>
+<p>在正式版 App 中，Firebase Crashlytics 可能接收崩溃报告与特定非致命错误诊断事件，包括 stack trace、错误分类、网络或 API 错误信息、HTTP 状态码、App 版本／build 信息、操作系统与设备元数据、installation 标识符、语言或功能元数据，以及用于诊断异常缓慢翻译请求的部分耗时数据。</p>
+<p>我们目前的诊断实现设计为不刻意将您的翻译原文、翻译结果、电子邮件、Firebase 用户 UID、RevenueCat customer identifier、订阅收据或 purchase token 写入 Crashlytics 诊断内容。</p>
+
+<h2>2. 第三方服务提供商</h2>
+<ul>
+  <li><strong>Google Gemini API / Google Search grounding：</strong>AI 文本处理，以及适用时使用即时网络信息进行 grounding。</li>
+  <li><strong>Google Firebase：</strong>匿名验证、Cloud Firestore 同步、Remote Config、Firebase Installations 与相关 App 功能。</li>
+  <li><strong>Firebase Crashlytics：</strong>崩溃报告、非致命错误诊断与特定技术性能诊断。</li>
+  <li><strong>RevenueCat：</strong>订阅验证、购买记录、权益管理、订阅状态同步及恢复购买。</li>
+  <li><strong>Apple App Store / Google Play：</strong>付款处理、计费、订阅管理及平台购买记录。</li>
+</ul>
+<p>各第三方服务提供商依其自身条款与隐私规范处理数据。我们仅提供或允许其访问执行相关功能合理所需的信息。</p>
+
+<h2>3. 数据使用目的</h2>
+<ul>
+  <li>提供翻译与 AI 语言功能。</li>
+  <li>验证匿名 App 会话并同步服务状态。</li>
+  <li>执行免费额度、试用、安全与防滥用机制。</li>
+  <li>验证、恢复及管理 Premium 订阅。</li>
+  <li>诊断崩溃、错误、连接问题与异常缓慢的请求。</li>
+  <li>维持服务可靠性、安全性与兼容性。</li>
+</ul>
+
+<h2>4. 广告与追踪</h2>
+<p>依 Slanguage 当前版本的实现，我们不会将上述信息用于第三方广告，也不会为了定向广告或广告效果衡量而追踪您在其他公司 App 或网站上的活动。</p>
+
+<h2>5. 数据安全</h2>
+<p>我们对本 App 与支持的在线服务之间传输的数据使用行业标准 HTTPS/TLS 加密。任何电子传输或存储方式均无法保证绝对安全，因此我们无法保证百分之百的安全性。</p>
+
+<h2>6. 数据保留与删除</h2>
+<p>在一般翻译流程中，Slanguage 不会刻意将翻译原文或生成的翻译结果持久存储在我们自己的云端数据库。匿名标识符、使用量／额度状态、订阅信息及诊断记录，可能在提供服务、防止滥用、验证购买、诊断技术问题、遵守法律义务，以及符合第三方服务提供商适用保留政策所合理必要的期间内保留。</p>
+<p>如前所述，Google 表示与 Grounding with Google Search 相关的数据会保存 30 天。其他第三方服务的保留期间依各服务提供商政策而定。</p>
+<p>您可以通过本 App 或设备提供的功能清除本地数据；订阅则可通过 Apple 或 Google 账户设置管理或取消。如需请求删除由 Slanguage 控制且可由您的请求合理识别的数据，请发送邮件至 <a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a>。由于 Slanguage 主要使用匿名标识符，我们可能需要您提供合理必要的信息以定位相关匿名记录；部分数据也可能因技术上无法与您本人关联，而无法根据请求识别。</p>
+
+<h2>7. 您的选择</h2>
+<p>如果您不希望将文本提交给 AI 处理，可以选择不使用翻译功能。当本 App 显示隐私或 AI 处理披露时，您也可以选择不继续。您也可以停止使用本 App、清除本地数据，并通过适用平台管理订阅。</p>
+
+<h2>8. 政策变更</h2>
+<p>我们可能因本 App 功能、第三方服务、法律要求或数据处理方式变化而更新本政策。更新时会修改“最后更新”日期；如有重大变化，我们也可能视情况在 App 内通知。</p>
+
+<h2>9. 联系我们</h2>
+<p>如有隐私问题或数据删除请求，请联系：</p>
+<p><strong>SwipeUp Labs / Slanguage Support</strong><br>
+<a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a></p>
+
+<footer>
+<a href="terms-cn.html">服务条款</a>
+</footer>
 </body>
 </html>
