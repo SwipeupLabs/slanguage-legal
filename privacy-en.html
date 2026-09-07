@@ -17,6 +17,8 @@
   nav a { margin-right: 14px; }
   h1 { border-bottom: 2px solid #e5e5e5; padding-bottom: 12px; }
   h2 { margin-top: 32px; }
+  h3 { margin-top: 22px; }
+  h4 { margin-top: 18px; }
   li { margin: 8px 0; }
   .meta { opacity: 0.75; }
   .note { padding: 12px 14px; border: 1px solid #d8d8d8; border-radius: 10px; }
@@ -33,15 +35,16 @@
 
 <h1>Slanguage Privacy Policy</h1>
 <p class="meta"><strong>Effective Date:</strong> August 12, 2026<br>
-<strong>Last Updated:</strong> August 12, 2026</p>
+<strong>Last Updated:</strong> September 7, 2026</p>
 
-<p>Slanguage is developed and operated by SwipeUp Labs (“we,” “us,” or “our”). This Privacy Policy explains what information is processed when you use the Slanguage mobile application (“Slanguage” or the “App”), why it is processed, which service providers are involved, and the choices available to you.</p>
+<p>Slanguage is developed and operated by SwipeUp Labs (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). This Privacy Policy explains what information is processed when you use the Slanguage mobile application (&ldquo;Slanguage&rdquo; or the &ldquo;App&rdquo;), why it is processed, which service providers are involved, and the choices available to you.</p>
 
 <h2>1. Information We Process</h2>
 
 <h3>1.1 Translation Text and AI Processing</h3>
-<p>When you use Slanguage’s translation, contextual-language, slang, or tone features, the text you enter is transmitted over an encrypted connection to the Google Gemini API for AI processing. Slanguage does not intentionally store your translation input or generated translation result in its own persistent cloud database as part of the normal translation workflow.</p>
-<p>Some requests may use Google Search grounding to improve context or current-information handling. Google states that, when Grounding with Google Search is used, prompts, contextual information, and generated output are stored by Google for 30 days for purposes related to grounded results, search suggestions, debugging, and testing. Google’s handling of such data is governed by Google’s applicable terms and privacy documentation.</p>
+<p>When you use Slanguage&rsquo;s translation, contextual-language, slang, or tone features, the text you enter is transmitted over an encrypted connection to the Slanguage backend. The Slanguage backend then forwards the translation text, together with the necessary language, locale, and tone-related information, to Google Gemini, a third-party AI service, for AI processing. Google Gemini generates the translation result, which is returned through the Slanguage backend to your App.</p>
+<p>As part of the normal translation workflow, Slanguage does not intentionally persist your translation input or generated translation result in Slanguage&rsquo;s own cloud database.</p>
+<p>Some requests may use Google Search grounding to improve context or current-information handling. Google states that, when Grounding with Google Search is used, prompts, contextual information, and generated output are stored by Google for 30 days for purposes related to grounded results, search suggestions, debugging, and testing. Google&rsquo;s retention and use of data in connection with the Gemini API and Google Search Grounding are governed by Google&rsquo;s then-applicable Gemini API Terms and privacy documentation.</p>
 
 <h3>1.2 Anonymous Identifiers</h3>
 <p>Slanguage does not require you to register with your name, email address, or password. However, the App and its service providers may generate and process anonymous or pseudonymous identifiers needed to operate the service, such as a Firebase Anonymous Authentication UID, Firebase installation or Crashlytics installation identifiers, and a RevenueCat App User ID.</p>
@@ -57,13 +60,28 @@
 <p>In release versions of the App, Firebase Crashlytics may receive crash reports and selected non-fatal diagnostic events. These may include stack traces, error categories, network or API error information, HTTP status codes, App version/build information, operating system and device metadata, installation identifiers, locale or feature metadata, and selected timing measurements used to diagnose unusually slow translation requests.</p>
 <p>Our diagnostic implementation is designed not to intentionally include your translation input, translation result, email address, Firebase user UID, RevenueCat customer identifier, subscription receipt, or purchase token in Crashlytics diagnostic context.</p>
 
+<h3>1.6 Local Translation History</h3>
+<p>Slanguage stores your translation history locally on your device. This local history may include: translation input, translation result, source and target languages, tone, and timestamps.</p>
+<p>Local translation history is not synchronized to the Slanguage cloud.</p>
+<p>You may delete individual history entries, use the in-app &ldquo;Clear Translation History&rdquo; option, clear App data on supported platforms, or uninstall the App. Local history remains on your device until you delete it, clear App data, or remove the App.</p>
+
+<h3>1.7 Feedback and Translation Error Reports</h3>
+
+<h4>A. Translation error report</h4>
+<p><em>This only occurs when you actively submit a report on the translation result screen.</em></p>
+<p>If you choose to report a translation issue from the result screen, Slanguage may send: the current translation input, translation result, error or report category, any description you voluntarily provide, target language, timestamp, App version and build, and the iOS or Android platform. These reports are delivered to the Slanguage team through Google Forms and Google Workspace, and are used solely to: process that specific report, improve Slanguage translation quality, and debug related issues.</p>
+
+<h4>B. General feedback</h4>
+<p>If you contact Slanguage voluntarily by email, the App may prefill: App version information and general device information, together with any content or attachments you choose to include. The email is actively sent from your own mail client.</p>
+
 <h2>2. Third-Party Service Providers</h2>
 <ul>
-  <li><strong>Google Gemini API / Google Search grounding:</strong> AI text processing and, when applicable, grounding with current web information.</li>
-  <li><strong>Google Firebase:</strong> anonymous authentication, Cloud Firestore synchronization, Remote Config, Firebase Installations, and related App functionality.</li>
-  <li><strong>Firebase Crashlytics:</strong> crash reporting, non-fatal diagnostics, and selected technical performance diagnostics.</li>
-  <li><strong>RevenueCat:</strong> subscription validation, purchase history, entitlement management, subscription status synchronization, and purchase restoration.</li>
-  <li><strong>Apple App Store / Google Play:</strong> payment processing, billing, subscription management, and platform purchase records.</li>
+  <li><strong>Google Gemini / Google Search grounding:</strong> Third-party AI text processing and, when applicable, grounding with current web information. Google&rsquo;s retention and use of data in connection with the Gemini API and Google Search Grounding are governed by Google&rsquo;s then-applicable Gemini API Terms and privacy documentation.</li>
+  <li><strong>Google Firebase:</strong> Anonymous authentication, Cloud Firestore synchronization, Remote Config, Firebase Installations, and related App functionality. Firebase App Check is used to help prevent unauthorized requests and abuse, and may rely on platform integrity services such as Google Play Integrity (Android) and Apple App Attest / DeviceCheck (iOS). These platform services may process necessary app and device integrity and technical information to help verify that requests come from a legitimate App installation.</li>
+  <li><strong>Firebase Crashlytics:</strong> Crash reporting, non-fatal diagnostics, and selected technical performance diagnostics.</li>
+  <li><strong>Google Forms / Google Workspace:</strong> Storage of translation error reports that users actively submit.</li>
+  <li><strong>RevenueCat:</strong> Subscription validation, purchase history, entitlement management, subscription status synchronization, and purchase restoration.</li>
+  <li><strong>Apple App Store / Google Play:</strong> Payment processing, billing, subscription management, and platform purchase records.</li>
 </ul>
 <p>Each third-party provider processes data under its own terms and privacy practices. We provide or permit access only to information reasonably necessary to operate the relevant feature.</p>
 
@@ -74,30 +92,54 @@
   <li>To enforce free usage limits, trials, security measures, and anti-abuse controls.</li>
   <li>To validate, restore, and manage Premium subscriptions.</li>
   <li>To diagnose crashes, errors, connectivity problems, and unusually slow requests.</li>
+  <li>To process translation error reports you actively submit, and to improve translation quality and debug related issues.</li>
   <li>To maintain service reliability, security, and compatibility.</li>
 </ul>
 
 <h2>4. Advertising and Tracking</h2>
-<p>Based on the current version of Slanguage, we do not use the information described above for third-party advertising, and we do not use it to track you across apps or websites owned by other companies for targeted advertising or advertising measurement.</p>
+<p>Based on the current version of Slanguage, we do not use the information described above for third-party advertising, and we do not use it to track you across apps or websites owned by other companies for targeted advertising or advertising measurement. In the current version, Slanguage does not use Advertising ID, AdMob, Firebase Analytics, or cross-app tracking.</p>
 
 <h2>5. Data Security</h2>
 <p>We use industry-standard HTTPS/TLS encryption for data transmitted between the App and supported online services. No method of electronic transmission or storage is completely secure, so absolute security cannot be guaranteed.</p>
 
 <h2>6. Data Retention and Deletion</h2>
-<p>Slanguage does not intentionally persist translation input or generated translation results in its own cloud database during the normal translation workflow. Anonymous identifiers, usage/quota state, subscription information, and diagnostic records may be retained for as long as reasonably necessary to provide the service, prevent abuse, validate purchases, diagnose technical problems, comply with legal obligations, and meet the applicable retention practices of our service providers.</p>
-<p>As noted above, Google states that data associated with Grounding with Google Search is stored for 30 days. Other third-party retention periods are governed by the applicable provider’s policies.</p>
-<p>You may clear locally stored App data using available App or device controls. You may manage or cancel subscriptions through your Apple or Google account settings. To request deletion of data that Slanguage controls and that can reasonably be identified from your request, contact us at <a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a>. Because Slanguage primarily uses anonymous identifiers, we may need information reasonably necessary to locate the relevant anonymous record, and in some cases a record may not be technically linkable to you.</p>
+
+<h3>A. Normal translation request</h3>
+<p>Slanguage does not intentionally persist normal translation input or generated translation results in Slanguage&rsquo;s own cloud database.</p>
+
+<h3>B. Local history</h3>
+<p>Translation history is stored locally on your device until you delete individual entries, clear translation history in the App, clear App data on a supported platform, or uninstall the App.</p>
+
+<h3>C. AI consent record</h3>
+<p>Your AI processing consent status is stored locally on your device. It remains on the device until App data is removed or the consent requirement is materially updated in a future version.</p>
+
+<h3>D. Translation error reports</h3>
+<p>Translation error reports that you actively submit may be stored in Google Forms / Google Workspace for as long as reasonably necessary for operations and issue resolution, and in accordance with Google&rsquo;s applicable policies. If you would like Slanguage to delete reasonably identifiable report data, please contact us using the email in Section 9.</p>
+
+<h3>E. Diagnostics, subscriptions, and Google Gemini</h3>
+<p>Anonymous identifiers, usage and quota state, subscription information, and diagnostic records may be retained for as long as reasonably necessary to provide the service, prevent abuse, validate purchases, diagnose technical problems, and comply with legal obligations, and are also subject to the applicable retention practices and policies of our third-party service providers. As noted above, data associated with Google Search Grounding is stated by Google to be stored for 30 days; Google&rsquo;s retention and use of Gemini API and Search Grounding data are governed by Google&rsquo;s then-applicable terms and documentation.</p>
+
+<p>You may clear locally stored App data using available App or device controls. You may manage or cancel subscriptions through your Apple or Google account settings. To request deletion of data that Slanguage controls and that can reasonably be identified from your request, contact us at the email in Section 9. Because Slanguage primarily uses anonymous identifiers, we may need information reasonably necessary to locate the relevant record, and in some cases a record may not be technically linkable to you.</p>
 
 <h2>7. Your Choices</h2>
-<p>You can choose not to submit text for AI processing by not using the translation features. Where the App presents a privacy or AI-processing disclosure, you may choose not to proceed. You may also stop using the App, clear local App data, and manage your subscription through the applicable platform.</p>
+<p>Before you send a translation for the first time, Slanguage shows you a &ldquo;Translation &amp; Data Processing&rdquo; notice. This notice explains that your translation text will be transmitted through the Slanguage backend to Google Gemini, a third-party AI service.</p>
+<p>You may choose either:</p>
+<ul>
+  <li><strong>Not Now</strong> &mdash; the translation request will not be sent to the Slanguage backend or to Google Gemini.</li>
+  <li><strong>Agree and Translate</strong> &mdash; translation processing will proceed.</li>
+</ul>
+<p>Your consent choice is stored locally on your device. If material changes are made to how we process data in the future, Slanguage may ask for your consent again.</p>
+<p>To withdraw your AI processing consent choice today, you may clear App data on supported platforms, or uninstall and reinstall the App. There is currently no dedicated in-app button to revoke AI consent separately. For questions or deletion requests regarding other data that Slanguage controls, please use the contact information in Section 9.</p>
+<p>You may also, at any time, choose not to submit text for AI processing by not using the translation features, stop using the App, clear local App data, and manage your subscription through the applicable platform.</p>
 
 <h2>8. Changes to This Policy</h2>
-<p>We may update this Privacy Policy to reflect changes in the App, service providers, legal requirements, or data practices. We will update the “Last Updated” date when we make changes. Material changes may also be communicated in the App where appropriate.</p>
+<p>We may update this Privacy Policy to reflect changes in the App, service providers, legal requirements, or data practices. We will update the &ldquo;Last Updated&rdquo; date when we make changes. Material changes may also be communicated in the App where appropriate.</p>
 
 <h2>9. Contact Us</h2>
 <p>For privacy questions or deletion requests, contact:</p>
 <p><strong>SwipeUp Labs / Slanguage Support</strong><br>
 <a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a></p>
+<p class="meta">To help us locate translation error reports or other relevant records when you request deletion, please include, if possible: approximate date and time, the type of report or request, and a brief description or the relevant translation content.</p>
 
 <footer>
 <a href="terms-en.html">Terms of Service</a>
