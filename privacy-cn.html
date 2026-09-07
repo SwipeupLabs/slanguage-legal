@@ -7,7 +7,7 @@
 <style>
   :root { color-scheme: light dark; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
     line-height: 1.7;
     max-width: 880px;
     margin: 40px auto;
@@ -17,6 +17,8 @@
   nav a { margin-right: 14px; }
   h1 { border-bottom: 2px solid #e5e5e5; padding-bottom: 12px; }
   h2 { margin-top: 32px; }
+  h3 { margin-top: 22px; }
+  h4 { margin-top: 18px; }
   li { margin: 8px 0; }
   .meta { opacity: 0.75; }
   .note { padding: 12px 14px; border: 1px solid #d8d8d8; border-radius: 10px; }
@@ -33,15 +35,16 @@
 
 <h1>Slanguage 隐私政策</h1>
 <p class="meta"><strong>生效日期：</strong>2026 年 8 月 12 日<br>
-<strong>最后更新：</strong>2026 年 8 月 12 日</p>
+<strong>最后更新：</strong>2026 年 9 月 7 日</p>
 
-<p>Slanguage 由 SwipeUp Labs 开发与运营（以下简称“我们”）。本隐私政策说明您使用 Slanguage 移动应用程序（以下简称“Slanguage”或“本 App”）时，我们会处理哪些信息、处理目的、涉及哪些第三方服务，以及您可以采取的隐私选择。</p>
+<p>Slanguage 由 SwipeUp Labs 开发与运营（以下简称「我们」）。本隐私政策说明您使用 Slanguage 移动应用程序（以下简称「Slanguage」或「本 App」）时，我们会处理哪些信息、处理目的、涉及哪些第三方服务，以及您可以采取的隐私选择。</p>
 
 <h2>1. 我们处理的信息</h2>
 
 <h3>1.1 翻译文本与 AI 处理</h3>
-<p>当您使用 Slanguage 的翻译、语境、俚语或语气功能时，您输入的文本会通过加密连接传送至 Google Gemini API 进行 AI 处理。在一般翻译流程中，Slanguage 不会刻意将您的翻译原文或生成的翻译结果持久存储在我们自己的云端数据库中。</p>
-<p>部分请求可能使用 Google Search grounding，以改善语境或即时信息处理。Google 表示，使用 Grounding with Google Search 时，提示内容、上下文信息与生成输出会由 Google 保存 30 天，用于与 grounding 结果、搜索建议、调试与测试相关的目的。Google 对该等数据的处理受其适用条款与隐私文件约束。</p>
+<p>当您使用 Slanguage 的翻译、语境、俚语或语气功能时，您输入的文本会通过加密连接传送至 Slanguage backend。接着，Slanguage backend 会将翻译文本，以及必要的语言、语系与语气相关信息，转送给第三方 AI 服务 Google Gemini 进行 AI 处理。Google Gemini 生成翻译结果后，会再经由 Slanguage backend 回传至您的 App。</p>
+<p>在一般翻译流程中，Slanguage 不会刻意将您的翻译原文或生成的翻译结果，持久存储在 Slanguage 自己控制的云端数据库中。</p>
+<p>部分请求可能使用 Google Search grounding，以改善语境或即时信息处理。Google 表示，使用 Grounding with Google Search 时，提示内容、上下文信息与生成输出会由 Google 保存 30 天，用于与 grounding 结果、搜索建议、调试与测试相关的目的。Google 对 Gemini API 与 Google Search Grounding 相关数据的保存与使用，依 Google 当时适用的 Gemini API Terms 与隐私文件约束。</p>
 
 <h3>1.2 匿名标识符</h3>
 <p>Slanguage 不要求您使用姓名、电子邮件或密码注册。不过，本 App 与服务提供商可能会生成及处理提供服务所需的匿名或假名标识符，例如 Firebase 匿名验证 UID、Firebase installation / Crashlytics installation 标识符，以及 RevenueCat App User ID。</p>
@@ -57,11 +60,26 @@
 <p>在正式版 App 中，Firebase Crashlytics 可能接收崩溃报告与特定非致命错误诊断事件，包括 stack trace、错误分类、网络或 API 错误信息、HTTP 状态码、App 版本／build 信息、操作系统与设备元数据、installation 标识符、语言或功能元数据，以及用于诊断异常缓慢翻译请求的部分耗时数据。</p>
 <p>我们目前的诊断实现设计为不刻意将您的翻译原文、翻译结果、电子邮件、Firebase 用户 UID、RevenueCat customer identifier、订阅收据或 purchase token 写入 Crashlytics 诊断内容。</p>
 
+<h3>1.6 本机翻译历史</h3>
+<p>Slanguage 会将您的翻译历史存储于您的设备本机。本机历史内容可能包括：翻译原文、翻译结果、来源语言与目标语言、语气，以及时间戳记。</p>
+<p>本机翻译历史不会同步至 Slanguage 云端。</p>
+<p>您可以删除单条历史记录、使用 App 内的「清除翻译历史」功能、在支持的平台上清除 App 数据，或移除 App。本机历史会一直保留在设备上，直到您自行删除、清除 App 数据或移除 App 为止。</p>
+
+<h3>1.7 反馈与翻译错误回报</h3>
+
+<h4>A. 翻译错误回报</h4>
+<p><em>只有当您在翻译结果页主动送出回报时，才会发生这项处理。</em></p>
+<p>如果您从结果页选择回报翻译问题，Slanguage 可能会传送：本次翻译原文、翻译结果、错误或回报分类、您自行填写的描述、目标语言、时间戳记、App 版本与 build，以及 iOS 或 Android 平台。这些回报会通过 Google Forms 与 Google Workspace 提供给 Slanguage 团队，用途仅限于：处理该次特定回报、改善 Slanguage 翻译质量，以及调试相关问题。</p>
+
+<h4>B. 一般反馈</h4>
+<p>如果您主动以电子邮件联系 Slanguage，App 可能会预先填入：App 版本信息与一般性设备信息，再加上您选择自行输入的任何内容或附加文件。电子邮件会由您自己的邮件客户端主动送出。</p>
+
 <h2>2. 第三方服务提供商</h2>
 <ul>
-  <li><strong>Google Gemini API / Google Search grounding：</strong>AI 文本处理，以及适用时使用即时网络信息进行 grounding。</li>
-  <li><strong>Google Firebase：</strong>匿名验证、Cloud Firestore 同步、Remote Config、Firebase Installations 与相关 App 功能。</li>
+  <li><strong>Google Gemini / Google Search grounding：</strong>第三方 AI 文本处理，以及适用时使用即时网络信息进行 grounding。Google 对 Gemini API 与 Google Search Grounding 相关数据的保存与使用，依 Google 当时适用的 Gemini API Terms 与隐私文件约束。</li>
+  <li><strong>Google Firebase：</strong>匿名验证、Cloud Firestore 同步、Remote Config、Firebase Installations 与相关 App 功能。Firebase App Check 用于协助防止未经授权的请求与滥用，并可能依赖平台完整性服务，例如 Android 的 Google Play Integrity 与 iOS 的 Apple App Attest / DeviceCheck。这些平台服务可能会处理必要的 App 与设备完整性及技术信息，以协助验证请求是否来自合法的 App 安装。</li>
   <li><strong>Firebase Crashlytics：</strong>崩溃报告、非致命错误诊断与特定技术性能诊断。</li>
+  <li><strong>Google Forms / Google Workspace：</strong>存储用户主动提交的翻译错误回报。</li>
   <li><strong>RevenueCat：</strong>订阅验证、购买记录、权益管理、订阅状态同步及恢复购买。</li>
   <li><strong>Apple App Store / Google Play：</strong>付款处理、计费、订阅管理及平台购买记录。</li>
 </ul>
@@ -74,30 +92,54 @@
   <li>执行免费额度、试用、安全与防滥用机制。</li>
   <li>验证、恢复及管理 Premium 订阅。</li>
   <li>诊断崩溃、错误、连接问题与异常缓慢的请求。</li>
+  <li>处理您主动送出的翻译错误回报，并用于改善翻译质量与调试相关问题。</li>
   <li>维持服务可靠性、安全性与兼容性。</li>
 </ul>
 
 <h2>4. 广告与追踪</h2>
-<p>依 Slanguage 当前版本的实现，我们不会将上述信息用于第三方广告，也不会为了定向广告或广告效果衡量而追踪您在其他公司 App 或网站上的活动。</p>
+<p>依 Slanguage 当前版本的实现，我们不会将上述信息用于第三方广告，也不会为了定向广告或广告效果衡量而追踪您在其他公司 App 或网站上的活动。目前版本中，Slanguage 不使用 Advertising ID、AdMob、Firebase Analytics 或跨 App 追踪。</p>
 
 <h2>5. 数据安全</h2>
 <p>我们对本 App 与支持的在线服务之间传输的数据使用行业标准 HTTPS/TLS 加密。任何电子传输或存储方式均无法保证绝对安全，因此我们无法保证百分之百的安全性。</p>
 
 <h2>6. 数据保留与删除</h2>
-<p>在一般翻译流程中，Slanguage 不会刻意将翻译原文或生成的翻译结果持久存储在我们自己的云端数据库。匿名标识符、使用量／额度状态、订阅信息及诊断记录，可能在提供服务、防止滥用、验证购买、诊断技术问题、遵守法律义务，以及符合第三方服务提供商适用保留政策所合理必要的期间内保留。</p>
-<p>如前所述，Google 表示与 Grounding with Google Search 相关的数据会保存 30 天。其他第三方服务的保留期间依各服务提供商政策而定。</p>
-<p>您可以通过本 App 或设备提供的功能清除本地数据；订阅则可通过 Apple 或 Google 账户设置管理或取消。如需请求删除由 Slanguage 控制且可由您的请求合理识别的数据，请发送邮件至 <a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a>。由于 Slanguage 主要使用匿名标识符，我们可能需要您提供合理必要的信息以定位相关匿名记录；部分数据也可能因技术上无法与您本人关联，而无法根据请求识别。</p>
+
+<h3>A. 一般翻译请求</h3>
+<p>Slanguage 不会刻意将一般翻译原文或生成的翻译结果，持久存储于 Slanguage 自己控制的云端数据库。</p>
+
+<h3>B. 本机历史</h3>
+<p>翻译历史存储于您的设备本机，直到您删除单条纪录、在 App 中清除翻译历史、在支持的平台上清除 App 数据，或移除 App 为止。</p>
+
+<h3>C. AI 同意纪录</h3>
+<p>您的 AI 处理同意状态会存储于设备本机，会一直保留到 App 数据被移除，或未来版本的同意要求有重大更新为止。</p>
+
+<h3>D. 翻译错误回报</h3>
+<p>您主动送出的翻译错误回报，可能会依运营与问题处理所合理必要的期间，以及 Google 适用的政策，保存在 Google Forms / Google Workspace。如果您希望 Slanguage 删除可合理识别的回报数据，请使用第 9 节的电子邮件与我们联系。</p>
+
+<h3>E. 诊断、订阅与 Google Gemini</h3>
+<p>匿名标识符、使用量与额度状态、订阅信息及诊断纪录，可能在提供服务、防止滥用、验证购买、诊断技术问题、遵守法律义务所合理必要的期间内保留，同时亦须符合第三方服务提供商适用的保留实务与政策。如前所述，Google 表示与 Grounding with Google Search 相关的数据会保存 30 天；Google 对 Gemini API 与 Search Grounding 数据的保存与使用，依 Google 当时适用的条款与文件约束。</p>
+
+<p>您可以通过本 App 或设备提供的功能清除本机数据；订阅则可通过 Apple 或 Google 账户设置管理或取消。如需请求删除由 Slanguage 控制且可由您的请求合理识别的数据，请使用第 9 节的联系方式。由于 Slanguage 主要使用匿名标识符，我们可能需要您提供合理必要的信息以定位相关纪录；部分数据也可能因技术上无法与您本人关联，而无法根据请求识别。</p>
 
 <h2>7. 您的选择</h2>
-<p>如果您不希望将文本提交给 AI 处理，可以选择不使用翻译功能。当本 App 显示隐私或 AI 处理披露时，您也可以选择不继续。您也可以停止使用本 App、清除本地数据，并通过适用平台管理订阅。</p>
+<p>在您第一次送出翻译前，Slanguage 会显示「翻译与数据处理」说明。这份说明会解释：您的翻译文本会经由 Slanguage backend 传送给第三方 AI 服务 Google Gemini。</p>
+<p>您可以选择：</p>
+<ul>
+  <li><strong>暂不使用</strong>：翻译请求不会被送到 Slanguage backend，也不会送到 Google Gemini。</li>
+  <li><strong>同意并翻译</strong>：翻译处理才会继续进行。</li>
+</ul>
+<p>您的同意选择会存储于设备本机。如果未来我们对数据处理方式有重大变更，Slanguage 可能会再次向您要求同意。</p>
+<p>若您现在要撤回 AI 处理的同意选择，可以在支持的平台上清除 App 数据，或删除并重新安装 App。目前版本没有个别用于「撤销 AI 同意」的专属 App 内按钮。如对 Slanguage 控制的其他数据有查询或删除需求，请使用第 9 节的联系信息。</p>
+<p>您亦得随时选择不使用翻译功能（借此不送出任何文本给 AI 处理）、停止使用本 App、清除本机 App 数据，以及透过适用平台管理订阅。</p>
 
 <h2>8. 政策变更</h2>
-<p>我们可能因本 App 功能、第三方服务、法律要求或数据处理方式变化而更新本政策。更新时会修改“最后更新”日期；如有重大变化，我们也可能视情况在 App 内通知。</p>
+<p>我们可能因本 App 功能、第三方服务、法律要求或数据处理方式变更而更新本政策。更新时会修改「最后更新」日期；如有重大变更，我们亦可能视情况于 App 内通知。</p>
 
 <h2>9. 联系我们</h2>
 <p>如有隐私问题或数据删除请求，请联系：</p>
 <p><strong>SwipeUp Labs / Slanguage Support</strong><br>
 <a href="mailto:swipeuplabs.huayixia@gmail.com">swipeuplabs.huayixia@gmail.com</a></p>
+<p class="meta">当您提出删除要求时，若能尽量提供：大约日期与时间、回报或请求类型，以及相关翻译内容或简短描述，将有助于我们找到对应的翻译错误回报或其他相关纪录。</p>
 
 <footer>
 <a href="terms-cn.html">服务条款</a>
