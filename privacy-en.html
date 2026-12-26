@@ -35,14 +35,14 @@
 
 <h1>Slanguage Privacy Policy</h1>
 <p class="meta"><strong>Effective Date:</strong> August 12, 2026<br>
-<strong>Last Updated:</strong> September 7, 2026</p>
+<strong>Last Updated:</strong> December 26, 2026</p>
 
 <p>Slanguage is developed and operated by SwipeUp Labs (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). This Privacy Policy explains what information is processed when you use the Slanguage mobile application (&ldquo;Slanguage&rdquo; or the &ldquo;App&rdquo;), why it is processed, which service providers are involved, and the choices available to you.</p>
 
 <h2>1. Information We Process</h2>
 
 <h3>1.1 Translation Text and AI Processing</h3>
-<p>When you use Slanguage&rsquo;s translation, contextual-language, slang, or tone features, the text you enter is transmitted over an encrypted connection to the Slanguage backend. The Slanguage backend then forwards the translation text, together with the necessary language, locale, and tone-related information, to Google Gemini, a third-party AI service, for AI processing. Google Gemini generates the translation result, which is returned through the Slanguage backend to your App.</p>
+<p>When you use Slanguage&rsquo;s translation, contextual-language, slang, tone, or pronunciation/phonetic lookup features, the relevant text is transmitted over an encrypted connection to the Slanguage backend. The Slanguage backend then forwards that text, together with the necessary language, locale, and tone-related information, to Google Gemini (our primary third-party AI service) for AI processing. Only when you have granted v2 AI processing consent and the primary AI service is temporarily unavailable will the Slanguage backend automatically fall back to OpenAI (our fallback third-party AI service); users with legacy v1 consent or older App versions remain on Google Gemini only and their text is not sent to OpenAI. The AI provider generates the result, which is returned through the Slanguage backend to your App.</p>
 <p>As part of the normal translation workflow, Slanguage does not intentionally persist your translation input or generated translation result in Slanguage&rsquo;s own cloud database.</p>
 <p>Some requests may use Google Search grounding to improve context or current-information handling. Google states that, when Grounding with Google Search is used, prompts, contextual information, and generated output are stored by Google for 30 days for purposes related to grounded results, search suggestions, debugging, and testing. Google&rsquo;s retention and use of data in connection with the Gemini API and Google Search Grounding are governed by Google&rsquo;s then-applicable Gemini API Terms and privacy documentation.</p>
 
@@ -76,7 +76,8 @@
 
 <h2>2. Third-Party Service Providers</h2>
 <ul>
-  <li><strong>Google Gemini / Google Search grounding:</strong> Third-party AI text processing and, when applicable, grounding with current web information. Google&rsquo;s retention and use of data in connection with the Gemini API and Google Search Grounding are governed by Google&rsquo;s then-applicable Gemini API Terms and privacy documentation.</li>
+  <li><strong>Google Gemini / Google Search grounding:</strong> Primary third-party AI text processing and, when applicable, grounding with current web information. Google&rsquo;s retention and use of data in connection with the Gemini API and Google Search Grounding are governed by Google&rsquo;s then-applicable Gemini API Terms and privacy documentation.</li>
+  <li><strong>OpenAI:</strong> Fallback third-party AI text processing used only when you have granted v2 AI processing consent and the primary AI service is temporarily unavailable or rate-limited. OpenAI&rsquo;s retention and use of API data are governed by OpenAI&rsquo;s then-applicable API terms and privacy policy.</li>
   <li><strong>Google Firebase:</strong> Anonymous authentication, Cloud Firestore synchronization, Remote Config, Firebase Installations, and related App functionality. Firebase App Check is used to help prevent unauthorized requests and abuse, and may rely on platform integrity services such as Google Play Integrity (Android) and Apple App Attest / DeviceCheck (iOS). These platform services may process necessary app and device integrity and technical information to help verify that requests come from a legitimate App installation.</li>
   <li><strong>Firebase Crashlytics:</strong> Crash reporting, non-fatal diagnostics, and selected technical performance diagnostics.</li>
   <li><strong>Google Forms / Google Workspace:</strong> Storage of translation error reports that users actively submit.</li>
@@ -116,17 +117,17 @@
 <h3>D. Translation error reports</h3>
 <p>Translation error reports that you actively submit may be stored in Google Forms / Google Workspace for as long as reasonably necessary for operations and issue resolution, and in accordance with Google&rsquo;s applicable policies. If you would like Slanguage to delete reasonably identifiable report data, please contact us using the email in Section 9.</p>
 
-<h3>E. Diagnostics, subscriptions, and Google Gemini</h3>
-<p>Anonymous identifiers, usage and quota state, subscription information, and diagnostic records may be retained for as long as reasonably necessary to provide the service, prevent abuse, validate purchases, diagnose technical problems, and comply with legal obligations, and are also subject to the applicable retention practices and policies of our third-party service providers. As noted above, data associated with Google Search Grounding is stated by Google to be stored for 30 days; Google&rsquo;s retention and use of Gemini API and Search Grounding data are governed by Google&rsquo;s then-applicable terms and documentation.</p>
+<h3>E. Diagnostics, subscriptions, and Third-Party AI Services (Google Gemini &amp; OpenAI)</h3>
+<p>Anonymous identifiers, usage and quota state, subscription information, and diagnostic records may be retained for as long as reasonably necessary to provide the service, prevent abuse, validate purchases, diagnose technical problems, and comply with legal obligations, and are also subject to the applicable retention practices and policies of our third-party service providers. As noted above, data associated with Google Search Grounding is stated by Google to be stored for 30 days; Google&rsquo;s and OpenAI&rsquo;s retention and use of API data are governed by their respective then-applicable terms and privacy documentation.</p>
 
 <p>You may clear locally stored App data using available App or device controls. You may manage or cancel subscriptions through your Apple or Google account settings. To request deletion of data that Slanguage controls and that can reasonably be identified from your request, contact us at the email in Section 9. Because Slanguage primarily uses anonymous identifiers, we may need information reasonably necessary to locate the relevant record, and in some cases a record may not be technically linkable to you.</p>
 
 <h2>7. Your Choices</h2>
-<p>Before you send a translation for the first time, Slanguage shows you a &ldquo;Translation &amp; Data Processing&rdquo; notice. This notice explains that your translation text will be transmitted through the Slanguage backend to Google Gemini, a third-party AI service.</p>
+<p>Before you send a translation for the first time, Slanguage shows you a &ldquo;Translation &amp; Data Processing&rdquo; notice. This notice explains that text used for translation, tone-adjustment, and pronunciation/phonetic lookup will be transmitted through the Slanguage backend to Google Gemini as our primary third-party AI service, and&mdash;with your consent&mdash;to OpenAI only as a fallback when Google Gemini is temporarily unavailable.</p>
 <p>You may choose either:</p>
 <ul>
-  <li><strong>Not Now</strong> &mdash; the translation request will not be sent to the Slanguage backend or to Google Gemini.</li>
-  <li><strong>Agree and Translate</strong> &mdash; translation processing will proceed.</li>
+  <li><strong>Not Now</strong> &mdash; for first-time users, the translation request will not be sent to the Slanguage backend or to Google Gemini / OpenAI. For existing users who previously consented to Google Gemini only (v1) and decline the one-time fallback upgrade prompt, you can continue using Google Gemini, your text will not be sent to OpenAI, and the fallback prompt will not be shown again.</li>
+  <li><strong>Agree and Translate</strong> &mdash; enables primary (Google Gemini) and fallback (OpenAI) AI processing and proceeds with translation.</li>
 </ul>
 <p>Your consent choice is stored locally on your device. If material changes are made to how we process data in the future, Slanguage may ask for your consent again.</p>
 <p>To withdraw your AI processing consent choice today, you may clear App data on supported platforms, or uninstall and reinstall the App. There is currently no dedicated in-app button to revoke AI consent separately. For questions or deletion requests regarding other data that Slanguage controls, please use the contact information in Section 9.</p>

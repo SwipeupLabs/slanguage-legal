@@ -35,14 +35,14 @@
 
 <h1>Slanguage 隱私權政策</h1>
 <p class="meta"><strong>生效日期：</strong>2026 年 8 月 12 日<br>
-<strong>最後更新：</strong>2026 年 9 月 7 日</p>
+<strong>最後更新：</strong>2026 年 12 月 26 日</p>
 
 <p>Slanguage 由 SwipeUp Labs 開發與營運（以下稱「我們」）。本隱私權政策說明您使用 Slanguage 行動應用程式（以下稱「Slanguage」或「本 App」）時，我們會處理哪些資訊、處理目的、涉及哪些第三方服務，以及您可以採取的隱私權選擇。</p>
 
 <h2>1. 我們處理的資訊</h2>
 
 <h3>1.1 翻譯文字與 AI 處理</h3>
-<p>當您使用 Slanguage 的翻譯、語境、俚語或語氣功能時，您輸入的文字會透過加密連線傳送至 Slanguage backend。接著，Slanguage backend 會將翻譯文字，以及必要的語言、語系與語氣相關資訊，轉送給第三方 AI 服務 Google Gemini 進行 AI 處理。Google Gemini 產生翻譯結果後，會再經由 Slanguage backend 回傳至您的 App。</p>
+<p>當您使用 Slanguage 的翻譯、語境、俚語、語氣或音標／發音查詢功能時，相關文字會透過加密連線傳送至 Slanguage backend。接著，Slanguage backend 會將翻譯或音標查詢文字，以及必要的語言、語系與語氣相關資訊，轉送給主要第三方 AI 服務 Google Gemini 進行 AI 處理；僅在您已同意新版（v2）AI 處理同意聲明且主要 AI 服務暫時無法使用時，Slanguage backend 才會自動改由備援第三方 AI 服務 OpenAI 處理（僅同意舊版 v1 聲明或使用舊版 App 的使用者仍只會使用 Google Gemini，不會將文字傳送至 OpenAI）。AI 服務產生結果後，會再經由 Slanguage backend 回傳至您的 App。</p>
 <p>在一般翻譯流程中，Slanguage 不會刻意將您的翻譯原文或產生的翻譯結果，持久儲存於 Slanguage 自己控制的雲端資料庫。</p>
 <p>部分請求可能使用 Google Search grounding，以改善語境或即時資訊處理。Google 表示，使用 Grounding with Google Search 時，提示內容、脈絡資訊與生成輸出會由 Google 保存 30 天，用於與 grounding 結果、搜尋建議、除錯與測試相關的目的。Google 對 Gemini API 與 Google Search Grounding 相關資料的保存與使用，依 Google 當時適用的 Gemini API Terms 與隱私權文件規範。</p>
 
@@ -76,7 +76,8 @@
 
 <h2>2. 第三方服務供應商</h2>
 <ul>
-  <li><strong>Google Gemini / Google Search grounding：</strong>第三方 AI 文字處理，以及適用時使用即時網路資訊進行 grounding。Google 對 Gemini API 與 Google Search Grounding 相關資料的保存與使用，依 Google 當時適用的 Gemini API Terms 與隱私權文件規範。</li>
+  <li><strong>Google Gemini / Google Search grounding：</strong>主要第三方 AI 文字處理，以及適用時使用即時網路資訊進行 grounding。Google 對 Gemini API 與 Google Search Grounding 相關資料的保存與使用，依 Google 當時適用的 Gemini API Terms 與隱私權文件規範。</li>
+  <li><strong>OpenAI：</strong>備援第三方 AI 文字處理，僅在您已同意新版（v2）AI 處理同意聲明且主要 AI 服務暫時異常或限流時啟用。OpenAI 對 API 資料的保存與使用，依 OpenAI 當時適用的 API 條款與隱私權政策規範。</li>
   <li><strong>Google Firebase：</strong>匿名驗證、Cloud Firestore 同步、Remote Config、Firebase Installations 與相關 App 功能。Firebase App Check 用於協助防止未經授權的請求與濫用，並可能依賴平台完整性服務，例如 Android 的 Google Play Integrity 與 iOS 的 Apple App Attest / DeviceCheck。這些平台服務可能會處理必要的 App 與裝置完整性及技術資訊，以協助驗證請求是否來自合法的 App 安裝。</li>
   <li><strong>Firebase Crashlytics：</strong>當機回報、非致命錯誤診斷與特定技術效能診斷。</li>
   <li><strong>Google Forms / Google Workspace：</strong>儲存使用者主動提交的翻譯錯誤回報。</li>
@@ -116,17 +117,17 @@
 <h3>D. 翻譯錯誤回報</h3>
 <p>您主動送出的翻譯錯誤回報，可能會依營運與問題處理所合理必要的期間，以及 Google 適用的政策，保存在 Google Forms / Google Workspace。如果您希望 Slanguage 刪除可合理識別的回報資料，請使用第 9 節的電子郵件與我們聯絡。</p>
 
-<h3>E. 診斷、訂閱與 Google Gemini</h3>
-<p>匿名識別碼、使用量與額度狀態、訂閱資訊及診斷紀錄，可能在提供服務、防止濫用、驗證購買、診斷技術問題、遵守法律義務所合理必要的期間內保存，同時亦須符合第三方服務供應商適用的保存實務與政策。如前所述，Google 表示與 Grounding with Google Search 相關的資料會保存 30 天；Google 對 Gemini API 與 Search Grounding 資料的保存與使用，依 Google 當時適用的條款與文件規範。</p>
+<h3>E. 診斷、訂閱與第三方 AI 服務（Google Gemini 與 OpenAI）</h3>
+<p>匿名識別碼、使用量與額度狀態、訂閱資訊及診斷紀錄，可能在提供服務、防止濫用、驗證購買、診斷技術問題、遵守法律義務所合理必要的期間內保存，同時亦須符合第三方服務供應商適用的保存實務與政策。如前所述，Google 表示與 Grounding with Google Search 相關的資料會保存 30 天；Google 與 OpenAI 對各自 API 資料的保存與使用，依其當時適用的條款與隱私權文件規範。</p>
 
 <p>您可以透過本 App 或裝置提供的功能清除本機資料；訂閱則可透過 Apple 或 Google 帳戶設定管理或取消。如欲要求刪除由 Slanguage 控制且可由您的請求合理識別的資料，請使用第 9 節的聯絡方式。由於 Slanguage 主要使用匿名識別碼，我們可能需要您提供合理必要的資訊以定位相關紀錄；部分資料也可能因無法技術上與您本人連結，而無法依請求辨識。</p>
 
 <h2>7. 您的選擇</h2>
-<p>在您第一次送出翻譯前，Slanguage 會顯示「翻譯與資料處理」說明。這份說明會解釋：您的翻譯文字會經由 Slanguage backend 傳送給第三方 AI 服務 Google Gemini。</p>
+<p>在您第一次送出翻譯前，Slanguage 會顯示「翻譯與資料處理」說明。這份說明會解釋：用於翻譯、語氣調整與音標／發音查詢的文字，會經由 Slanguage backend 傳送給主要第三方 AI 服務 Google Gemini，並在您同意的情況下，於 Google Gemini 暫時無法使用時改由備援服務 OpenAI 處理。</p>
 <p>您可以選擇：</p>
 <ul>
-  <li><strong>暫不使用</strong>：翻譯請求不會被送到 Slanguage backend，也不會送到 Google Gemini。</li>
-  <li><strong>同意並翻譯</strong>：翻譯處理才會繼續進行。</li>
+  <li><strong>暫不使用</strong>：若為首次使用，翻譯請求不會被送到 Slanguage backend，也不會送到 Google Gemini 或 OpenAI；若您先前已同意僅使用 Google Gemini（舊版 v1 同意）並拒絕本次備援更新，您仍可繼續使用 Google Gemini，文字不會傳送至 OpenAI，且系統不會重複彈出該備援提示。</li>
+  <li><strong>同意並翻譯</strong>：啟用主要服務（Google Gemini）及備援服務（OpenAI）並繼續進行翻譯處理。</li>
 </ul>
 <p>您的同意選擇會儲存於裝置本機。如果未來我們對資料處理方式有重大變更，Slanguage 可能會再次向您要求同意。</p>
 <p>若您現在要撤回 AI 處理的同意選擇，可以在支援的平台上清除 App 資料，或刪除並重新安裝 App。目前版本沒有個別用於「撤銷 AI 同意」的專屬 App 內按鈕。如對 Slanguage 控制的其他資料有查詢或刪除需求，請使用第 9 節的聯絡資訊。</p>
